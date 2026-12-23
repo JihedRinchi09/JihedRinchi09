@@ -1,183 +1,30 @@
-<div align="center">
+<img src="./assets/hero.svg" width="100%" alt="Jihed Rinchi, robotics and embedded systems developer. A robot maps a room and drives to its goal." />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e1a,50:185FA5,100:1D9E75&height=200&section=header&text=Jihed%20Rinchi&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Robotics%20%7C%20AI%20%7C%20Embedded%20Systems%20%7C%20Autonomous%20Systems&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+<p align="center">
+  <a href="https://linkedin.com/in/rinchi-jihed-4a0b50266">LinkedIn</a> &nbsp;&nbsp;
+  <a href="https://github.com/JihedRinchi09">GitHub</a> &nbsp;&nbsp;
+  <a href="https://www.instagram.com/jihed_rinchi_09">Instagram</a>
+</p>
 
-<br/>
+I build autonomous systems that connect AI to real hardware, from self-navigating robots to IoT monitoring. Right now I'm working on **navigation with ROS2 and SLAM**, and learning **LLM integration for robotics** and **Embedded Linux with Yocto**.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=378ADD&center=true&vCenter=true&multiline=true&width=700&height=70&lines=Building+intelligent+autonomous+systems+%F0%9F%A4%96;ROS2+%7C+SLAM+%7C+Computer+Vision+%7C+LLM-powered+robots)](https://git.io/typing-svg)
+## How my robots work
 
-<br/>
+<img src="./assets/stack.svg" width="100%" alt="See: YOLO, OpenCV, LiDAR, IMU, SLAM. Think: LangChain, RAG, Ollama, Whisper, PyTorch. Move: ROS2, Nav2, MoveIt2, Gazebo, C++, Python. Run on: Jetson, Raspberry Pi, STM32, ESP32, Yocto, Buildroot, FreeRTOS, Linux." />
 
-![Profile Views](https://komarev.com/ghpvc/?username=JihedRinchi09&style=flat-square&color=378ADD&label=PROFILE+VIEWS)
-![GitHub followers](https://img.shields.io/github/followers/JihedRinchi09?style=flat-square&color=1D9E75&label=Followers)
-![GitHub stars](https://img.shields.io/github/stars/JihedRinchi09?style=flat-square&color=EF9F27&label=Total%20Stars)
+## Missions
 
-</div>
+| Project | What it does | Built with |
+|:--|:--|:--|
+| 🤖 [**autonomous-rover-ros2**](https://github.com/JihedRinchi09/autonomous-rover-ros2) | Full autonomous differential-drive rover with LiDAR odometry and Gazebo simulation | ROS2 Humble, Nav2, SLAM Toolbox, C++ |
+| 🎙️ [**voice-llm-robot**](https://github.com/JihedRinchi09/voice-llm-robot) | A robot you talk to, which executes spoken commands in real time | Whisper, Ollama, ROS2 actions, Jetson |
+| 🧭 [**navigation-system**](https://github.com/JihedRinchi09/navigation-system) | Multi-robot fleet navigation with behavior trees and waypoint following | Nav2, MPPI, Gazebo Harmonic |
+| 🔥 [**buildroot-custom-bsp**](https://github.com/JihedRinchi09/buildroot-custom-bsp) | A minimal Linux image for ARM Cortex-A, with custom kernel and device trees | Buildroot, Yocto |
 
----
+## Activity
 
-## 👨‍💻 About Me
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=JihedRinchi09&hide_border=true&background=1A0826&ring=FF3D9A&fire=FF8A3D&currStreakLabel=D7B8FF&sideLabels=D7B8FF&currStreakNum=FFF4FB&sideNums=FFF4FB&dates=B493C4&stroke=35164A" alt="GitHub contribution streak" />
+</p>
 
-Hey! I'm **Jihed**, a Robotics & Embedded Systems Developer from **Nabeul, Tunisia 🇹🇳**  
-I'm passionate about building intelligent autonomous systems that bridge the gap between AI and real-world hardware.  
-From self-navigating robots to smart IoT solutions — I love turning complex ideas into things that actually work.
-
-<br/>
-
-| | |
-|---|---|
-| 🔭 **Currently working on** | Autonomous navigation with ROS2 & SLAM |
-| 🧠 **Learning** | LLM integration for robotics & Embedded Linux (Yocto) |
-| 🌱 **Interests** | Computer Vision, Voice Robots, IoT Monitoring |
-| 📍 **Location** | Nabeul, Tunisia |
-| 💬 **Ask me about** | ROS2, SLAM, YOLOv8, Raspberry Pi, Jetson |
-| ⚡ **Fun fact** | I teach robots to see, think, and move 🤖 |
-
----
-
-## 🚀 Current Focus
-
-<table>
-  <tr>
-    <td align="center" width="180">🤖<br/><b>Autonomous Robotics</b><br/><sub>ROS2 · Nav2 · SLAM</sub></td>
-    <td align="center" width="180">🧠<br/><b>AI / LLM Systems</b><br/><sub>LangChain · Ollama · RAG</sub></td>
-    <td align="center" width="180">🎯<br/><b>Computer Vision</b><br/><sub>YOLOv8 · OpenCV · Tracking</sub></td>
-    <td align="center" width="180">⚡<br/><b>Embedded Linux</b><br/><sub>Yocto · Buildroot · BSP</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="180">🎙️<br/><b>Voice Robots</b><br/><sub>Whisper · TTS · ROS2</sub></td>
-    <td align="center" width="180">🚗<br/><b>Autonomous Nav</b><br/><sub>SLAM · LiDAR · IMU</sub></td>
-    <td align="center" width="180">🔧<br/><b>Embedded Dev</b><br/><sub>STM32 · ESP32 · RTOS</sub></td>
-    <td align="center" width="180">🐧<br/><b>Embedded Linux</b><br/><sub>Yocto · Buildroot · BSP</sub></td>
-  </tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-### 🤖 Robotics & Simulation
-![ROS2](https://img.shields.io/badge/ROS2_Humble/Jazzy-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![Gazebo](https://img.shields.io/badge/Gazebo-FF6600?style=for-the-badge&logoColor=white)
-![Nav2](https://img.shields.io/badge/Nav2-1D9E75?style=for-the-badge)
-![SLAM](https://img.shields.io/badge/SLAM_Toolbox-0a2240?style=for-the-badge)
-![MoveIt2](https://img.shields.io/badge/MoveIt2-378ADD?style=for-the-badge)
-
-### 🧠 AI & Computer Vision
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLOv8%2Fv11-111111?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![Whisper](https://img.shields.io/badge/OpenAI_Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-### ⚡ Embedded Systems & OS
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Yocto](https://img.shields.io/badge/Yocto_Project-7F77DD?style=for-the-badge&logoColor=white)
-![Buildroot](https://img.shields.io/badge/Buildroot-D85A30?style=for-the-badge&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-003153?style=for-the-badge)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-
-### 🔧 Hardware
-![Jetson](https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi_4%2F5-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-
----
-
-## 📌 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🤖 [autonomous-rover-ros2](https://github.com/JihedRinchi09/autonomous-rover-ros2)
-Full-stack autonomous navigation robot — ROS2 Humble, Nav2 stack, SLAM Toolbox, LiDAR odometry, Gazebo simulation, custom differential drive.
-
-![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat-square&logo=ros)
-![Nav2](https://img.shields.io/badge/Nav2-1D9E75?style=flat-square)
-![SLAM](https://img.shields.io/badge/SLAM-378ADD?style=flat-square)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus)
-
-</td>
-<td width="50%">
-
-### 🎙️ [voice-llm-robot](https://github.com/JihedRinchi09/voice-llm-robot)
-Conversational robot assistant — Whisper ASR + local LLM (Ollama) + ROS2 action clients for real-time verbal command execution on Jetson.
-
-![LLM](https://img.shields.io/badge/LLM-7F77DD?style=flat-square)
-![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai)
-![Jetson](https://img.shields.io/badge/Jetson-76B900?style=flat-square&logo=nvidia)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🔥 [buildroot-custom-bsp](https://github.com/JihedRinchi09/buildroot-custom-bsp)
-Minimal embedded Linux image for ARM Cortex-A — Buildroot + Yocto meta layers, custom kernel config, device trees, cross-compilation toolchain.
-
-![Buildroot](https://img.shields.io/badge/Buildroot-D85A30?style=flat-square)
-![Yocto](https://img.shields.io/badge/Yocto-7F77DD?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![ARM](https://img.shields.io/badge/ARM-0091BD?style=flat-square&logo=arm)
-
-</td>
-<td width="50%">
-
-### 🧭 [navigation-system](https://github.com/JihedRinchi09/navigation-system)
-Full-stack ROS2 autonomous navigation — Nav2, SLAM Toolbox, Gazebo Harmonic, multi-robot fleet coordination, MPPI controller, behavior trees & waypoint following.
-
-![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat-square&logo=ros)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python)
-![Gazebo](https://img.shields.io/badge/Gazebo-FF6600?style=flat-square)
-![Nav2](https://img.shields.io/badge/Nav2-1D9E75?style=flat-square)
-
-</td>
-</tr>
-</table>
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=JihedRinchi09&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=378ADD&icon_color=1D9E75&text_color=c9d1d9&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JihedRinchi09&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=378ADD&text_color=c9d1d9&langs_count=6" />
-
-<br/>
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=JihedRinchi09&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=378ADD&ring=1D9E75&fire=EF9F27&currStreakLabel=c9d1d9&sideLabels=c9d1d9" />
-
-<br/>
-
-<img width="75%" src="https://github-readme-activity-graph.vercel.app/graph?username=JihedRinchi09&bg_color=0d1117&color=378ADD&line=1D9E75&point=EF9F27&area=true&hide_border=true" />
-
-</div>
-
----
-
-## 📡 Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rinchi-jihed-4a0b50266)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JihedRinchi09)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jihed_rinchi_09)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D9E75,50:185FA5,100:0a0e1a&height=100&section=footer" width="100%" />
-
-*"The best way to predict the future is to build it — one autonomous system at a time."*
-
-</div>
+💬 **Ask me about** ROS2, SLAM, YOLOv8, Raspberry Pi and Jetson.
