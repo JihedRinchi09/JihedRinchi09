@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" width="100%" alt="Jihed Rinchi, robotics and embedded systems developer. A robot maps a room and drives to its goal." />
+<img src="./hero.svg" width="100%" alt="Jihed Rinchi, robotics and embedded systems developer. A robot maps a room and drives to its goal." />
 
 <p align="center">
   <a href="https://linkedin.com/in/rinchi-jihed-4a0b50266">LinkedIn</a> &nbsp;&nbsp;
@@ -10,7 +10,7 @@ I build autonomous systems that connect AI to real hardware, from self-navigatin
 
 ## How my robots work
 
-<img src="./assets/stack.svg" width="100%" alt="See: YOLO, OpenCV, LiDAR, IMU, SLAM. Think: LangChain, RAG, Ollama, Whisper, PyTorch. Move: ROS2, Nav2, MoveIt2, Gazebo, C++, Python. Run on: Jetson, Raspberry Pi, STM32, ESP32, Yocto, Buildroot, FreeRTOS, Linux." />
+<img src="./stack.svg" width="100%" alt="See: YOLO, OpenCV, LiDAR, IMU, SLAM. Think: LangChain, RAG, Ollama, Whisper, PyTorch. Move: ROS2, Nav2, MoveIt2, Gazebo, C++, Python. Run on: Jetson, Raspberry Pi, STM32, ESP32, Yocto, Buildroot, FreeRTOS, Linux." />
 
 ## Missions
 
